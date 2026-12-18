@@ -1,68 +1,38 @@
 # BRB Counter
 
-A web application to help Cornell University students track and manage their BRB (Big Red Bucks) meal plan spending throughout the semester.
+Check whether your Cornell Big Red Bucks spending is on pace for the semester.
 
-## Description
+**Live:** [brbcounter.com](https://www.brbcounter.com)
 
-BRB Counter is a simple, user-friendly tool that calculates whether you're on track with your BRB spending. It analyzes your current BRB balance against the progress of the semester to determine if you're over-spending, under-spending, or perfectly on track with your meal plan.
-
-![App screenshot](home-page.png)
+![BRB Counter showing semester progress, BRBs used and projected spending](docs/screenshots/calculator.webp)
 
 ## Features
 
-- Calculate semester completion percentage based on current date
-- Track percentage of BRBs used
-- Project ideal weekly and daily BRB spending rates
-- Provide personalized feedback based on spending patterns
-- Informational popup explaining calculation methodology
+- Enter your starting and current BRB balance and get an answer in one click
+- Compares how much of the semester has passed with how much of your BRBs you've used
+- Projects the weekly and daily amount you can spend to finish the semester at zero
+- Tells you plainly whether you're over-spending, under-spending or right on pace
+- No sign-up, no tracking of your balance: everything is calculated in your browser
 
-## Tech Stack
+There is also an Android version: [BRB-Counter](https://github.com/JoshD94/BRB-Counter).
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Vercel for hosting and analytics
+## Tech stack
 
-## How It Works
+- HTML, CSS and vanilla JavaScript
+- Hosted on Vercel
 
-1. Enter your starting BRB amount (default is 400)
-2. Enter your current BRB balance
-3. Click "Calculate" to see:
-   - Semester completion percentage
-   - Percentage of BRBs used
-   - Projected weekly usage
-   - Projected daily usage
-   - A comment suggesting whether to adjust your spending
+## Run locally
 
-## Installation
+```bash
+git clone https://github.com/JoshD94/BRB-Counter-web.git
+cd "BRB-Counter-web/BRB counter"
+python3 -m http.server 8000
+```
 
-To run this project locally:
+Then open http://localhost:8000.
 
-1. Clone the repository
-   ```
-   git clone https://github.com/yourusername/BRB-Counter-web.git
-   ```
+Semester start and end dates live at the top of `calculate()` in `BRB counter/js/javascript.js`; update them each semester.
 
-2. Navigate to the project directory
-   ```
-   cd BRB-Counter-web/BRB\ counter/
-   ```
+## License
 
-3. Open the `index.html` file in your browser
-   ```
-   open index.html
-   ```
-   
-   Alternatively, you can use a simple HTTP server:
-   ```
-   python -m http.server
-   ```
-   Then visit `http://localhost:8000` in your browser.
-
-## Contributing
-
-Feel free to fork this repository and submit pull requests for any enhancements or bug fixes.
-
-## Author
-
-Developed by Joshua Dirga (2024)
+[MIT](LICENSE)
